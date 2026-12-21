@@ -36,6 +36,14 @@ These microservices are built with an **automation-first mindset**, focusing on 
 > More microservices coming soon...
 
 ---
+## 🔗 Make.com Workflows
+No-code and low-code integrations connecting business tools for reliable request tracking, notifications, and operational logging.
+
+- [**Notion Completed Requests → Slack Notifications**](https://github.com/E2nuu/itunu-automation-portfolio/tree/main/make-workflows/notion-completion-slack-alerts)  
+  Watches updated Notion requests, filters for completed work, checks a Google Sheets notification log by title, posts eligible notifications to Slack, and appends an audit row. Includes a sanitized Make.com blueprint and documented limitations.
+
+---
+
 ## 🧩 n8n Workflows
 Automations created using [n8n.io](https://n8n.io/creators/e2nu/), an open-source automation platform.
 
